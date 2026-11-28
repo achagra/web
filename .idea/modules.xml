@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/backend/backend/microservices/candidat/candidat.iml" filepath="$PROJECT_DIR$/backend/backend/microservices/candidat/candidat.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/backend/microservices/canditature/canditature.iml" filepath="$PROJECT_DIR$/backend/backend/microservices/canditature/canditature.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/codeSource_correctionProsit.iml" filepath="$PROJECT_DIR$/.idea/codeSource_correctionProsit.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/backend/eureka/eureka.iml" filepath="$PROJECT_DIR$/backend/backend/eureka/eureka.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/backend/microservices/job/job.iml" filepath="$PROJECT_DIR$/backend/backend/microservices/job/job.iml" />
+    </modules>
+  </component>
+</project>
